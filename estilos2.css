@@ -1,0 +1,179 @@
+*{
+    margin: 0;
+    padding: 0;
+    background: #FFD569;
+}
+.pagina1{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: black;
+    font-size: 2.1rem;
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+}
+.caja1{
+    background-image: url(imagenes/fondo1.svg);
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    background-position: center;
+}
+.filete{
+    background: black;
+    height: 50px;
+}
+.cosa1{
+    background: #94AFFF;
+    background-image: url(imagenes/camisa.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 400px;
+    background-size: 250px;
+}
+.cosa2{
+    background: #94AFFF;
+    background-image: url(imagenes/pantalon.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 400px;
+    background-size: 250px;                        
+}
+.cosa3{
+    background: #94AFFF;
+    background-image: url(imagenes/palo.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 400px;
+    background-size: 250px;        
+}
+.cosa4{
+    background: #94AFFF;
+    background-image: url(imagenes/pelota.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 400px;
+    background-size: 250px;  
+}
+
+.filete2{
+    background: lightskyblue;
+    height: 50px;
+}
+
+.video-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%; 
+    max-width: 600px;
+    height: 400px; 
+    background: #88DBBD;
+}
+  
+.mi-video {
+    width: 100%; 
+    height: auto; 
+    max-height: 100%; 
+    background: #88DBBD;
+}
+
+.ani2,h1{
+    text-align: center;
+    align-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    background: #88DBBD;
+
+}
+.ani3,h1{
+    text-align: center;
+    align-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    background: #88DBBD;
+
+}
+.ani4,h1{
+    text-align: center;
+    align-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    background: #88DBBD;
+
+}
+.ani5,h1{
+    text-align: center;
+    align-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    background: #88DBBD;
+
+}
+.ani6,h1{
+    text-align: center;
+    align-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    background: #88DBBD;
+
+}
+.ani7,h1{
+    text-align: center;
+    align-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    background: #88DBBD;
+
+}
+.ani8,h1{
+    text-align: center;
+    align-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    background: #88DBBD;
+
+}
+.ani9,h1{
+    text-align: center;
+    align-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    background: #88DBBD;
+
+}
+.ani10,h1{
+    text-align: center;
+    align-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    background: #88DBBD;
+
+}
+.ani11,h1{
+    text-align: center;
+    align-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    background: #88DBBD;
+
+}
+.ani12,h1{
+    text-align: center;
+    align-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    background: #88DBBD;
+
+}
+.ani13,h1{
+    text-align: center;
+    align-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    background: #88DBBD;
+
+}
+
+.ania{
+    background: #88DBBD;
+}
